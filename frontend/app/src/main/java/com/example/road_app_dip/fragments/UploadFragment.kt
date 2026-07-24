@@ -129,7 +129,7 @@ class UploadFragment : Fragment() {
                 val imagePart = MultipartBody.Part.createFormData("file", fileName, requestBody)
                 val captionPart = RequestBody.create("text/plain".toMediaTypeOrNull(), captionEditText.text.toString())
 
-                val response = api.uploadPost("Bearer $token", captionPart, imagePart) // 🛠️ Токенът се подава в Header-а
+                val response = api.uploadPost("Bearer $token", captionPart, imagePart) 
 
                 withContext(Dispatchers.Main) {
                     progressBar.visibility = View.GONE

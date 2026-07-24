@@ -19,13 +19,24 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:hint="Password"
-        android:inputType="textPassword" />
+        android:inputType="textPassword"
+        android:drawableEnd="@drawable/ic_eye"
+        android:paddingEnd="12dp"
+        android:drawablePadding="8dp" />
 
     <Button
         android:id="@+id/loginButton"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:text="Login" />
+    <ImageButton
+        android:id="@+id/togglePasswordVisibility"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/ic_eye_off"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:contentDescription="Покажи паролата"
+        android:padding="8dp"/>
 
     <Button
     android:id="@+id/registerButton"

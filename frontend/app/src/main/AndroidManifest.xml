@@ -32,7 +32,8 @@
             android:value="AIzaSyDQaYp0Lti309ieN1jAAzLgyGYng_6pqf4" />
         <activity
             android:name=".MainActivity"
-            android:exported="false" />
+            android:exported="false"
+            android:screenOrientation="portrait" />
 
         <uses-library
             android:name="org.apache.http.legacy"
@@ -41,7 +42,8 @@
         <activity
             android:name=".LoginActivity"
             android:exported="true"
-            tools:ignore="MissingClass" >
+            tools:ignore="MissingClass"
+            android:screenOrientation="portrait">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
 
